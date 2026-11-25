@@ -229,3 +229,13 @@ To stop these emails, reply "stop".
 
 | UTC | # | Тема | message id | Примечание |
 |---|---|---|---|---|
+| 2026-11-25 14:10 | 1 | Hustle Pups NYC: the example site, link again | 1a2130acf19c17fb | код bxuoj6x1h2, plain, через таблицу; напоминание |
+| 2026-11-25 14:35 | 2 | Did the Dog Dude example open for you? | 1a21321bb5c19773 | код tf0ebtwz3s, plain, через таблицу; напоминание |
+| 2026-11-25 14:55 | 3 | Main Line Dog Sitters: one more look | 1a21334021357326 | код e4wf4o6ki5, plain, через таблицу; напоминание |
+| 2026-11-25 15:20 | 4 | Philly Bow Wow example website (working link) | 1a2134af50c2e79a | код vb5saidmdc, plain, через таблицу; напоминание |
+| 2026-11-25 15:40 | 5 | Kara's K9 Retreat: the example, in case you missed it | 1a2135d320237504 | код mf5fj0y191, plain, через таблицу; напоминание |
+| 2026-11-25 16:05 | 6 | Snip Dogg: here's that example site again | 1a213741660ab629 | код 7zm8hbhxvv, plain, через таблицу; напоминание |
+| 2026-11-25 16:20 | 7 | Sugar's Pet Sitting: a working link to your example | 1a21381d29884144 | код aq03tqvftg, plain, через таблицу; напоминание |
+| 2026-11-25 18:35 | 8 | E & L Animal Clinic: following up on the example site | 1a213fd71ee21276 | код 55ijtn8o5b, plain, через таблицу; напоминание |
+| 2026-11-25 19:00 | 9 | Pet Lovers Animal Clinic: example website, second try | 1a214144ed07c0c6 | код 5px28goocq, plain, через таблицу; напоминание |
+| 2026-11-25 19:25 | 10 | Wags Animal Hospital: the refreshed-site example | 1a2142b31e58bd86 | код ml67yniu73, plain, через таблицу; напоминание |
