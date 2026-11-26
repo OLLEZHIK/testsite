@@ -226,3 +226,13 @@ If you'd rather not hear from us, reply "stop".
 
 | UTC | # | Тема | message id | Примечание |
 |---|---|---|---|---|
+| 2026-11-26 20:50 | 1 | Dara, the Walk This Way example (working link) | 1a2199f62a6aa96b | код jvet2v5m1s, plain, через таблицу; напоминание (День благодарения, по решению владельца) |
+| 2026-11-26 21:05 | 2 | Asger K9: did the example site open? | 1a219ad1b1cbc9b9 | код ipj6rulhjh, plain, через таблицу; напоминание (День благодарения, по решению владельца) |
+| 2026-11-26 21:25 | 3 | Ardon Pets Services: your example website, again | 1a219bf699c78803 | код 7ibrsg263g, plain, через таблицу; напоминание (День благодарения, по решению владельца) |
+| 2026-11-26 21:45 | 4 | Panda's Petsitting example site (direct link) | 1a219d1baae90c4b | код 3vekebnwqe, plain, через таблицу; напоминание (День благодарения, по решению владельца) |
+| 2026-11-26 22:05 | 5 | Debby, the cat-sitting example with the price estimate | 1a219e406a278430 | код pju11q74rx, plain, через таблицу; напоминание (День благодарения, по решению владельца) |
+| 2026-11-26 22:25 | 7 | Jackelyn, here's your example website again | 1a219f65af170c99 | код mrfgzjksnq, plain, через таблицу; напоминание (День благодарения, по решению владельца) |
+| 2026-11-26 22:40 | 9 | Delta Force K-9: following up on the example homepage | 1a21a041328bb46a | код 1nms3bc39x, plain, через таблицу; напоминание (День благодарения, по решению владельца) |
+| 2026-11-26 23:00 | 10 | Maspeth Animal Hospital: the phone-first example, second try | 1a21a166b9d43910 | код uk1srn832p, plain, через таблицу; напоминание (День благодарения, по решению владельца) |
+| 2026-11-26 23:20 | 6 | Roger's Bark: one more look at the example site | 1a21a28b8cf3d5ce | код u8v8aptijo, plain, через таблицу; напоминание (День благодарения, по решению владельца) |
+| 2026-11-26 23:40 | 8 | Paradise Pet Salon: the example site, working link | 1a21a3b00dfb73aa | код 5hhi9aqi0i, plain, через таблицу; напоминание (День благодарения, по решению владельца) |
