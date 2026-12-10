@@ -55,6 +55,27 @@ if (!single) {
   );
 }
 
+// Visit mark (template/beacon.js): every preview page tells pawenn whether a
+// person, not a bot, looked at it. Previews only, never a client's own build.
+if (!single) {
+  const beacon = `<script>${fs.readFileSync(path.join(root, "template", "beacon.js"), "utf8").replace(/^\/\/.*\n/gm, "")}</script>`;
+  let marked = 0;
+  const walk = (dir) => {
+    for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+      const f = path.join(dir, e.name);
+      if (e.isDirectory()) walk(f);
+      else if (e.name.endsWith(".html") && f !== path.join(dist, "index.html")) {
+        const html = fs.readFileSync(f, "utf8");
+        const at = html.lastIndexOf("</body>");
+        fs.writeFileSync(f, at < 0 ? html + beacon : html.slice(0, at) + beacon + html.slice(at));
+        marked++;
+      }
+    }
+  };
+  walk(dist);
+  console.log(`visit mark: ${marked} pages`);
+}
+
 // Short links for emails (short-links.txt): /<name> -> the preview.
 // A redirect, not a rewrite: the previews link their files relatively.
 if (!single && fs.existsSync(path.join(root, "short-links.txt"))) {
